@@ -1,0 +1,19 @@
+{
+  "name": "playwrightsaucedemo",
+  "version": "1.0.0",
+  "main": "index.js",
+   "scripts": {
+    "tests:chrome": "npx playwright test --config=playwright.config.ts --project=Chromium",
+    "tests:chrome:report": "npx playwright test --config=playwright.config.ts --project=Chromium --reporter=html"
+  
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.54.1",
+    "prettier": "^3.6.2"
+  }
+}
+
